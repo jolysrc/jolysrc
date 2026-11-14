@@ -2,7 +2,7 @@
 <h3 align="center">A pursuer of knowledge and an independent learner that takes avid interest in new technologies and unique opportunities. Also a full-stack developer with main focus on frontend.</h3>
 <br />
 
-- 🚀 I’m currently working at [Billwerk+](https://app.billwerk.plus/)
+- 🚀 I’m currently working at [Frisbii](https://frisbii.com/)
 
 - 🌱 I’m currently learning **Solidity**
 
