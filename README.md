@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.joly.dk"><img src="https://img.shields.io/badge/Portfolio-joly.dk-1f6feb?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/johnnylyy"><img src="https://img.shields.io/badge/LinkedIn-johnnylyy-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:johnny@joly.dk"><img src="https://img.shields.io/badge/Email-johnny%40joly.dk-D14836?style=for-the-badge" alt="Email" /></a>
+  <a href="mailto:jolysrc@atomicmail.io"><img src="https://img.shields.io/badge/Email-jolysrc%40atomicmail.io-D14836?style=for-the-badge" alt="Email" /></a>
   <a href="https://blog.joly.dk"><img src="https://img.shields.io/badge/Blog-coming%20soon-6e7681?style=for-the-badge" alt="Blog" /></a>
 </p>
 
