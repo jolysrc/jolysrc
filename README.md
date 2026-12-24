@@ -39,7 +39,7 @@
   <tr>
     <td><b>Mobile, Desktop &amp; Games</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=flutter,dart,electron,ionic,unity" alt="Mobile, desktop and game technologies" /><br />
+      <img src="https://skillicons.dev/icons?i=flutter,dart,electron,unity" alt="Mobile, desktop and game technologies" /><br />
       <img src="https://img.shields.io/badge/Expo-24292F?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
     </td>
   </tr>
@@ -73,7 +73,7 @@
   </tr>
 </table>
 
-**Also worked with:** Apache Cordova, NativeScript, React Native, Android, Jasmine, Karma
+**Also worked with:** Ionic, Apache Cordova, NativeScript, React Native, Android, Jasmine, Karma
 
 ---
 
