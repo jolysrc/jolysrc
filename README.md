@@ -18,6 +18,7 @@
 ## 👨‍💻 About me
 
 - 🚀 Currently working at [Frisbii](https://frisbii.com/)
+- 🤖 Building with **AI coding agents** & **MCP** workflows
 - 💬 Ask me about **Angular** and **Electron**
 - 🌱 Currently learning **Solidity**
 - 👯 Looking to collaborate on **Flutter** or **Web3** projects
@@ -33,11 +34,14 @@
 <table>
   <tr>
     <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,react,vue,nextjs" alt="Frontend technologies" /></td>
+    <td><img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,react,vue,nextjs,vite" alt="Frontend technologies" /></td>
   </tr>
   <tr>
     <td><b>Mobile, Desktop &amp; Games</b></td>
-    <td><img src="https://skillicons.dev/icons?i=flutter,dart,electron,ionic,unity" alt="Mobile, desktop and game technologies" /></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,electron,ionic,unity" alt="Mobile, desktop and game technologies" /><br />
+      <img src="https://img.shields.io/badge/Expo-24292F?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+    </td>
   </tr>
   <tr>
     <td><b>Backend &amp; Databases</b></td>
@@ -45,11 +49,23 @@
   </tr>
   <tr>
     <td><b>Cloud &amp; DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,linux,bash,git,jenkins,heroku" alt="Cloud and DevOps technologies" /></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,vercel,docker,linux,bash,git,jenkins,heroku" alt="Cloud and DevOps technologies" /></td>
   </tr>
   <tr>
     <td><b>Testing &amp; Design</b></td>
     <td><img src="https://skillicons.dev/icons?i=cypress,postman,figma,ps" alt="Testing and design tools" /></td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; Agentic Dev</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white" alt="Claude Code" />
+      <img src="https://img.shields.io/badge/OpenAI_Codex-10A37F?style=for-the-badge" alt="OpenAI Codex" />
+      <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+      <img src="https://img.shields.io/badge/Cursor-2B2F36?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+      <img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+      <img src="https://img.shields.io/badge/MCP-1F2937?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+    </td>
   </tr>
   <tr>
     <td><b>Web3 (learning)</b></td>
