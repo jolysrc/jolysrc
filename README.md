@@ -70,6 +70,6 @@
 ---
 
 <p align="center">
-  Happy to chat about Angular, Electron, Flutter or Web3 — reach me at
-  <a href="mailto:johnny@joly.dk">johnny@joly.dk</a>
+  Happy to chat about Angular, AI, Payment systems or anything — reach me at
+  <a href="mailto:jolysrc@joly.dk">jolysrc@joly.dk</a>
 </p>
